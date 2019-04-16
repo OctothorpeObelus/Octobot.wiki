@@ -7,4 +7,4 @@ Puts together a sentence using the Half Life Announcer's voice lines. If the use
 
 ### Examples
 $vox gordon freeman is an extreme amigo<br>
-$vox bizwarn gordon freeman _comma report to anomalous materials laboratory immediately _comma bizwarn
+$vox bizwarn gordon freeman _comma report to anomalous materials laboratory immediately
