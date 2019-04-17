@@ -6,5 +6,5 @@ Deletes any bot created messages through a range of x messages
 [int] - required
 
 ### Examples
-$delete 10
+$delete 10<br>
 $delete 4
