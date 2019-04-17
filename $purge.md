@@ -6,5 +6,5 @@ Deletes all messages in x range
 [int] - required
 
 ### Examples
-$purge 16
+$purge 16<br>
 $purge 7
